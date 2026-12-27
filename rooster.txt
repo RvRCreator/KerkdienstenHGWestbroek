@@ -1,0 +1,37 @@
+# Kerkdiensten Hervormde Gemeente Westbroek
+# Overgenomen van https://www.hervormdwestbroek.nl/Diensten/Dienstenrooster/
+#
+# Een regel per dag:
+# datum (jjjj-mm-dd) | bijzonderheid | tijd | voorganger, plaats | tijd | voorganger, plaats
+# Is er geen dienst, laat het vak dan leeg. Gebruik geen letters met accenten.
+#
+# Wijzigingsdatum van de foto waaruit deze lijst komt (voor de melding "Nieuw rooster"):
+foto: Thu, 17 Dec 2026 15:21:49 GMT
+
+2026-12-06 | Voorber. Heilig Avondmaal | 10.00 | Dr. P. Veerman, Ede | 18.30 | Ds. C. Hoek, Giessen
+2026-12-13 | Heilig Avondmaal | 10.00 | Ds. G.M. Bijkerk, Moordrecht | 18.30 | Ds. C.J. Rijsdijk, Montfoort
+2026-12-20 | | 10.00 | Ds. F. van den Bosch, Nunspeet | 18.30 | Ds. E.J. Terpstra, Bunschoten-Spakenburg
+2026-12-25 | 1e Kerstdag | 10.00 | Ds. C. van de Worp, 't Harde | 18.30 | Ds. J.W. Sterrenburg, Reeuwijk
+2026-12-26 | 2e Kerstdag | 10.00 | Kerstfeest Zondagschool | |
+2026-12-27 | | 10.00 | Ds. M. van der Zwan, IJsselstein | 18.30 | Ds. P. van der Schee, Werkendam
+2026-12-31 | Oudjaarsdag | | | 19.00 | Ds. L. Plug, Barneveld
+
+2027-01-01 | Nieuwjaarsdag | 10.00 | Ds. E.J. Hempenius, Lemmer | |
+2027-01-03 | | 10.00 | Ds. D. Dekker, Putten | 18.30 | Ds. T. Overbeeke, Barneveld
+2027-01-10 | | 10.00 | Ds. G. Wassinkmaat, Ede | 18.30 | Prop. J.Q. Oskam, Utrecht
+2027-01-17 | | 10.00 | Ds. F. van Roest, Zeist | 18.30 | Ds. E.C. de Waard, Nijkerk
+2027-01-24 | | 10.00 | Ds. J.C.A. van den Berge, Eemnes | 18.30 | Ds. E.G. de Kruijf, Maarssen
+2027-01-31 | | 10.00 | Ds. G.M. Bijkerk, Moordrecht | 18.30 | Ds. L. Plug, Barneveld
+
+2027-02-07 | Voorber. Heilig Avondmaal | 10.00 | Ds. H.J.P. de Pater, Nieuwegein | 18.30 | Ds. M. van der Zwan, IJsselstein
+2027-02-14 | Heilig Avondmaal | 10.00 | Ds. T.J. Lucas, Lage Vuursche | 18.30 | Ds. C. van de Scheur, Veenendaal
+2027-02-21 | | 10.00 | Dr. P.J. Visser, Den Haag | 18.30 | Ds. A.M. van Mourik, Waddinxveen
+2027-02-28 | | 10.00 | Ds. W.J.J. Glashouwer, Amersfoort | 18.30 | Ds. B.A. Belder, Brakel
+
+2027-03-07 | | 10.00 | Prop. A. Verstoep, Barneveld | 18.30 | Prop. C.J. Legemaat, Sliedrecht
+2027-03-10 | Biddag | 11.00 | Ds. F.R. Bruintjes, Westbroek | 19.00 | Ds. T.J. Lucas, Lage Vuursche
+2027-03-14 | | 10.00 | Prop. F. Grijzenhout, Leerdam | 18.30 | Ds. F.A.J. Heikoop, Loosdrecht
+2027-03-21 | | 10.00 | Prop. G.A. van Ginkel, Maartensdijk | 18.30 | Ds. H.J. van der Veen, Sliedrecht
+2027-03-26 | Goede vrijdag | | | 19.00 | Ds. W.P. Vermeulen, Utrecht
+2027-03-28 | 1e Paasdag | 10.00 | Ds. H.J.P. de Pater, Nieuwegein | 18.30 | Dr. M.J. Paul, Oegstgeest
+2027-03-29 | 2e Paasdag | 09.30 | Dienst door de jeugd | |
